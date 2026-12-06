@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Диагностика узлов</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <span id="page-title" class="brand">Диагностика соединения</span>
+      <span id="net-info" class="meta"></span>
+    </header>
+
+    <p id="summary" class="intro">Загрузка конфигурации из ссылки…</p>
+
+    <div class="actions">
+      <button id="run-btn" type="button" disabled>Проверить снова</button>
+      <button id="copy-btn" type="button" class="secondary" disabled>Скопировать отчёт</button>
+    </div>
+
+    <ul id="results" class="results" aria-live="polite"></ul>
+
+    <details id="builder-wrap" class="builder">
+      <summary>Конструктор ссылки</summary>
+      <p class="hint">По одной строке на узел: <code>Название | https://домен | /опциональный-файл</code></p>
+      <label class="field">
+        <span>Заголовок</span>
+        <input id="cfg-title" type="text" placeholder="Проверка узлов">
+      </label>
+      <label class="field">
+        <span>Узлы</span>
+        <textarea id="cfg-nodes" rows="5" placeholder="Узел 1 | https://example.com&#10;Подписка | https://sub.example.com | /rules/list.txt"></textarea>
+      </label>
+      <div class="actions">
+        <button id="build-btn" type="button" class="secondary">Собрать ссылку и открыть</button>
+      </div>
+      <output id="built-url" class="built-url"></output>
+    </details>
+
+    <noscript>Для проверки соединения нужен JavaScript.</noscript>
+  </main>
+</body>
+</html>
